@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "legacyhitbox",
+  "version": "${version}",
+  "name": "Legacy Hitbox",
+  "description": "A client-side Minecraft 1.8.9 mod that renders player hitboxes with fully configurable colors and thickness, built on Legacy Fabric",
+  "authors": [
+    "infloat"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/legacyhitbox/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.infloat.legacyhitbox.LegacyHitboxMod"
+    ]
+  },
+  "mixins": [
+    "legacyhitbox.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.8.9",
+    "legacy-fabric-api": "*"
+  }
+}
